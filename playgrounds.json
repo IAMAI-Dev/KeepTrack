@@ -72,6 +72,14 @@
             "latitude": 39.0840278,
             "longitude": 121.9786820,
             "angle": 347.17
+        },
+        {
+            "school": "广西水利电力职业技术学院",
+            "campus": "里建校区",
+            "name": "田径场",
+            "latitude": 23.209020,
+            "longitude": 108.177355,
+            "angle": 0
         }
     ]
 }
